@@ -4,20 +4,21 @@
   "channel": "stable",
   "platform": "windows-x64",
   "latest": {
-    "version": "0.6.13",
-    "published_at": "2026-11-15T09:37:13Z",
+    "version": "0.6.14",
+    "published_at": "2026-12-05T10:36:06Z",
     "minimum_supported_version": "0.6.0",
     "mandatory": false,
     "automatic_updates_enabled": true,
-    "download_url": "https://github.com/n00bdev-cyber/sistema-administrativo-updates/releases/download/v0.6.13/SistemaFuentes-Setup-0.6.13-unsigned.exe",
-    "sha256": "35b22e91f33df391fcc4868c70682fc597ae69a0305012f733a25e8a27e76afb",
-    "size": 15721992,
+    "download_url": "https://github.com/n00bdev-cyber/sistema-administrativo-updates/releases/download/v0.6.14/SistemaFuentes-Setup-0.6.14-unsigned.exe",
+    "sha256": "09f7fbb8034268ef7d13a300fb88bddcb2d2891137e5cb47d3a48dc7b58945fc",
+    "size": 15888286,
     "release_notes": [
-      "Precios de los libros en dólares: en «Cambiar datos o precio» escriba el precio en dólares y verá cuánto es en bolívares con el dólar de hoy. Los libros de antes siguen en bolívares hasta que les ponga el precio en dólares.",
-      "Al facturar, el precio sale en bolívares con el dólar de la fecha de la factura. Las facturas ya hechas no cambian: conservan sus bolívares y su dólar.",
-      "Si falta el dólar del día, avisa y ofrece el botón «Escribir el dólar».",
-      "Cada versión nueva guarda una copia de seguridad de la base antes de abrirla. Ninguna factura cambia.",
-      "Copias de seguridad y pantallas más rápidas. Nuevo tema en la Ayuda: «Precios en dólares y dólar del día»."
+      "Nuevo menú «Compras»: notas de entrega, facturas de compra, devoluciones y promoción, cuadre de temporada y proveedores.",
+      "Las notas de entrega suman los libros al inventario. Las devoluciones y la promoción los restan. Las facturas de compra no tocan el inventario: son para el contador.",
+      "La factura de compra se puede llenar desde la relación semanal de ventas.",
+      "Libro mensual de compras y libro mensual de ventas, impresos o en Excel.",
+      "Cuadre de temporada con una columna por nota y por factura. Temporada nueva: guarda una copia y deja cada libro en 0. No borra nada.",
+      "Antes de abrir la versión nueva se guarda una copia de la base. Ninguna factura cambia."
     ]
   }
 }
